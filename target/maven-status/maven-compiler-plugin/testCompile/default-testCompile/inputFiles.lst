@@ -1,0 +1,6 @@
+/home/camper/arrublas/HappyFeet_Veterinaria/src/test/java/com/happyfeet/util/DatabaseConnectionTest.java
+/home/camper/arrublas/HappyFeet_Veterinaria/src/test/java/com/happyfeet/integration/DatabaseSmokeTest.java
+/home/camper/arrublas/HappyFeet_Veterinaria/src/test/java/com/happyfeet/util/RepositoryErrorPropagationTest.java
+/home/camper/arrublas/HappyFeet_Veterinaria/src/test/java/com/happyfeet/CitaServiceImplTest.java
+/home/camper/arrublas/HappyFeet_Veterinaria/src/test/java/com/happyfeet/util/DatabaseConnectionCredentialGuardTest.java
+/home/camper/arrublas/HappyFeet_Veterinaria/src/test/java/com/happyfeet/model/entities/FacturaStateIdempotentTest.java
